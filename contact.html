@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=24600e83">
+<link rel="stylesheet" href="style.css?v=6f24e6bd">
 </head>
 <body>
 <div class="site">
@@ -31,10 +31,26 @@
 <div class="container page-container">
 <h1 class="page-title">Contact</h1>
 <div class="text-content">
-<p>For inquiries about available work, commissions or classes, please get in touch by email:</p>
-<p><a href="mailto:your-email@example.com">your-email@example.com</a></p>
+<p>For inquiries about available work, commissions or classes, please send a message using the form below.</p>
 
 </div>
+<form class="contact-form" action="https://formsubmit.co/rdutoit39@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New message from robdutoit.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://robdutoit.com/contact.html?sent=1">
+<input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off">
+<label>Name *<input type="text" name="name" required></label>
+<label>Email Address *<input type="email" name="email" required></label>
+<label>Message *<textarea name="message" rows="7" required></textarea></label>
+<button type="submit">Submit</button>
+</form>
+<p class="form-thanks" hidden>Thank you! Your message has been sent.</p>
+<script>
+if (new URLSearchParams(location.search).has('sent')) {
+  document.querySelector('.contact-form').hidden = true;
+  document.querySelector('.form-thanks').hidden = false;
+}
+</script>
 </div>
 </main>
 </div>
