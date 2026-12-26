@@ -40,12 +40,12 @@ img { display: block; max-width: 100%; }
 .main {
   flex: 1 1 auto;
   min-width: 0;
-  padding: 181px 136px 100px;
+  padding: 181px 56px 100px;
 }
 .main.image-page { padding-top: 77.60px; }
 .container { margin: 0; }
-.grid-container { max-width: 800px; }
-.page-container { max-width: 480px; }
+.grid-container { max-width: 890px; }
+.page-container { max-width: 840px; }
 
 .grid {
   display: grid;
@@ -78,9 +78,72 @@ img { display: block; max-width: 100%; }
   text-transform: none;
   margin-bottom: 83.60px;
 }
-.artwork { margin-bottom: 60px; }
+.artwork { margin-bottom: 83px; }
 .artwork:last-child { margin-bottom: 0; }
 .artwork img { width: 100%; height: auto; }
+.artwork-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+html.lightbox-open, html.lightbox-open body { overflow: hidden; }
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.94);
+}
+.lightbox[hidden] { display: none; }
+.lightbox-image {
+  max-width: calc(100vw - 120px);
+  max-height: calc(100vh - 48px);
+  width: auto;
+  height: auto;
+  cursor: pointer;
+  user-select: none;
+}
+.lightbox-close, .lightbox-prev, .lightbox-next {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.lightbox-close { top: 16px; right: 16px; width: 40px; height: 40px; z-index: 2; }
+.lightbox-close svg { width: 40px; height: 40px; }
+.lightbox-close circle { fill: #fff; stroke: rgba(0, 0, 0, 0.12); }
+.lightbox-close path { fill: none; stroke: #444; stroke-width: 1.6; }
+.lightbox-close:hover path { stroke: #111; }
+.lightbox-prev, .lightbox-next {
+  top: 0;
+  z-index: 1;
+  width: 72px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox-prev { left: 0; }
+.lightbox-next { right: 0; }
+.lightbox-prev svg, .lightbox-next svg { width: 22px; height: 36px; }
+.lightbox-prev path, .lightbox-next path {
+  fill: none;
+  stroke: #888;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lightbox-prev:hover path, .lightbox-next:hover path { stroke: #222; }
+@media (max-width: 760px) {
+  .lightbox-image { max-width: calc(100vw - 72px); max-height: calc(100vh - 32px); }
+  .lightbox-prev, .lightbox-next { width: 44px; }
+}
 .caption {
   font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
   font-size: 15px;

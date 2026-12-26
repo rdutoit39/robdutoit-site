@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=986a3706">
+<link rel="stylesheet" href="style.css?v=37c5c20b">
 </head>
 <body>
 <div class="site">
@@ -31,27 +31,120 @@
 <div class="container page-container">
 <h1 class="page-title">Charcoal</h1>
 <figure class="artwork">
-  <img src="images/E00334AE-8129-4ADD-9B31-21DF792965D2.jpg" width="3840" height="2840" alt="">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/E00334AE-8129-4ADD-9B31-21DF792965D2.jpg" width="3840" height="2840" alt="">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/F8EBA388-2469-4891-B423-8BA872850219.jpg" width="3840" height="2807" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/F8EBA388-2469-4891-B423-8BA872850219.jpg" width="3840" height="2807" alt="" loading="lazy">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/AB3C2659-8008-4D79-96BC-0A82CAB67FE2.jpg" width="3840" height="2797" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/AB3C2659-8008-4D79-96BC-0A82CAB67FE2.jpg" width="3840" height="2797" alt="" loading="lazy">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/1DCAD855-5FA4-458F-8B35-3E245C29BC94.jpg" width="3840" height="2799" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/1DCAD855-5FA4-458F-8B35-3E245C29BC94.jpg" width="3840" height="2799" alt="" loading="lazy">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/AE0E848D-89E3-4600-9C75-7DAD9A895E6C.jpg" width="3840" height="2827" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/AE0E848D-89E3-4600-9C75-7DAD9A895E6C.jpg" width="3840" height="2827" alt="" loading="lazy">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/E7DDC31A-D228-4EBF-9519-BD82B2E87679.jpg" width="3840" height="2806" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/E7DDC31A-D228-4EBF-9519-BD82B2E87679.jpg" width="3840" height="2806" alt="" loading="lazy">
+  </button>
 </figure>
 <figure class="artwork">
-  <img src="images/D95349B9-6A05-4068-8EF9-FC5BE1D849BD.jpg" width="3840" height="2798" alt="" loading="lazy">
+  <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/D95349B9-6A05-4068-8EF9-FC5BE1D849BD.jpg" width="3840" height="2798" alt="" loading="lazy">
+  </button>
 </figure>
 </div>
+<div class="lightbox" hidden>
+  <button type="button" class="lightbox-close" aria-label="Close image viewer">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"></circle><path d="M14 14 L26 26 M26 14 L14 26"></path></svg>
+  </button>
+  <button type="button" class="lightbox-prev" aria-label="Previous image">
+    <svg viewBox="0 0 24 40" aria-hidden="true"><path d="M18 4 L6 20 L18 36"></path></svg>
+  </button>
+  <img class="lightbox-image" alt="">
+  <button type="button" class="lightbox-next" aria-label="Next image">
+    <svg viewBox="0 0 24 40" aria-hidden="true"><path d="M6 4 L18 20 L6 36"></path></svg>
+  </button>
+</div>
+<script>
+(function () {
+  var images = Array.prototype.map.call(document.querySelectorAll('.artwork img'), function (img) {
+    return img.currentSrc || img.src;
+  });
+  if (!images.length) return;
+  var box = document.querySelector('.lightbox');
+  if (images.length < 2) {
+    box.querySelector('.lightbox-prev').hidden = true;
+    box.querySelector('.lightbox-next').hidden = true;
+  }
+  var picture = box.querySelector('.lightbox-image');
+  var index = 0;
+  var touchX = null;
+
+  function show(next) {
+    index = (next + images.length) % images.length;
+    picture.src = images[index];
+    var preload = new Image();
+    preload.src = images[(index + 1) % images.length];
+  }
+  function open(at) {
+    show(at);
+    box.hidden = false;
+    document.documentElement.classList.add('lightbox-open');
+    box.querySelector('.lightbox-close').focus();
+  }
+  function close() {
+    box.hidden = true;
+    document.documentElement.classList.remove('lightbox-open');
+    picture.removeAttribute('src');
+  }
+  function step(delta) { show(index + delta); }
+
+  document.querySelectorAll('.artwork-open').forEach(function (button, i) {
+    button.addEventListener('click', function () { open(i); });
+  });
+  box.querySelector('.lightbox-close').addEventListener('click', close);
+  box.querySelector('.lightbox-prev').addEventListener('click', function (event) {
+    event.stopPropagation();
+    step(-1);
+  });
+  box.querySelector('.lightbox-next').addEventListener('click', function (event) {
+    event.stopPropagation();
+    step(1);
+  });
+  picture.addEventListener('click', function () { step(1); });
+  box.addEventListener('click', function (event) {
+    if (event.target === box) close();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (box.hidden) return;
+    if (event.key === 'Escape') close();
+    else if (event.key === 'ArrowRight') step(1);
+    else if (event.key === 'ArrowLeft') step(-1);
+  });
+  box.addEventListener('touchstart', function (event) {
+    touchX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  box.addEventListener('touchend', function (event) {
+    if (touchX === null) return;
+    var dx = event.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+  }, { passive: true });
+})();
+</script>
 </main>
 </div>
 </body>
