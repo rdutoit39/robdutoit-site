@@ -14,18 +14,18 @@ img { display: block; max-width: 100%; }
 .sidebar {
   position: sticky;
   top: 0;
-  flex: 0 0 255px;
-  width: 255px;
+  flex: 0 0 287px;
+  width: 287px;
   max-height: 100vh;
   overflow-y: auto;
-  padding: 40px 20px 40px 18px;
+  padding: 74px 20px 40px 100px;
 }
 .logo {
-  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
-  font-size: 30px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 34px;
   line-height: 1.2;
   color: #222222;
-  margin-bottom: 54px;
+  margin-bottom: 68px;
 }
 .nav ul { list-style: none; }
 .nav li { font-size: 15px; line-height: 1.3; margin-bottom: 14px; }
@@ -33,24 +33,24 @@ img { display: block; max-width: 100%; }
 .nav li a:hover, .nav li a.active { color: #222222; }
 .nav .gallery-title { font-size: 16px; margin-bottom: 22.40px; }
 .nav .gallery-title a { color: #222222; }
-.nav .links { margin-top: 28px; }
-.nav .links li { font-size: 16px; margin-bottom: 19.60px; }
+.nav .links { margin-top: 52px; }
+.nav .links li { font-size: 16px; margin-bottom: 36.40px; }
 .nav .links a { color: #222222; }
 
 .main {
   flex: 1 1 auto;
   min-width: 0;
-  padding: 127px 10px 100px;
+  padding: 181px 136px 100px;
 }
-.main.image-page { padding-top: 41.20px; }
+.main.image-page { padding-top: 77.60px; }
 .container { margin: 0; }
-.grid-container { max-width: 1050px; }
-.page-container { max-width: 890px; }
+.grid-container { max-width: 800px; }
+.page-container { max-width: 480px; }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 63px;
+  gap: 61px;
 }
 .cover-image img, .cover-empty {
   width: 100%;
@@ -63,7 +63,7 @@ img { display: block; max-width: 100%; }
 .cover-title {
   text-align: center;
   color: #9B9B9B;
-  font-size: 14px;
+  font-size: 20px;
   margin-top: 12px;
 }
 
@@ -76,7 +76,7 @@ img { display: block; max-width: 100%; }
   text-align: center;
   letter-spacing: .02em;
   text-transform: none;
-  margin-bottom: 67.20px;
+  margin-bottom: 83.60px;
 }
 .artwork { margin-bottom: 60px; }
 .artwork:last-child { margin-bottom: 0; }
@@ -85,7 +85,7 @@ img { display: block; max-width: 100%; }
   font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
   font-size: 15px;
   color: #9B9B9B;
-  margin-top: 12px;
+  margin-top: 11px;
   line-height: 1.5;
 }
 
