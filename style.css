@@ -101,8 +101,8 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 }
 .lightbox[hidden] { display: none; }
 .lightbox-image {
-  max-width: calc(100vw - 120px);
-  max-height: calc(100vh - 48px);
+  max-width: min(calc(100vw - 120px), calc(100vw - 120px));
+  max-height: calc(100vh - 120px);
   width: auto;
   height: auto;
   cursor: pointer;
@@ -141,7 +141,10 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
 }
 .lightbox-prev:hover path, .lightbox-next:hover path { stroke: #222; }
 @media (max-width: 760px) {
-  .lightbox-image { max-width: calc(100vw - 72px); max-height: calc(100vh - 32px); }
+  .lightbox-image {
+    max-width: min(calc(100vw - 120px), calc(100vw - 72px));
+    max-height: calc(100vh - 120px);
+  }
   .lightbox-prev, .lightbox-next { width: 44px; }
 }
 .caption {
