@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rob DuToit - Dune Sunrise</title>
+<title>Rob DuToit - Sunrise</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=f9e3d974">
+<link rel="stylesheet" href="style.css?v=2aecd2bf">
 </head>
 <body>
 <div class="site">
@@ -16,11 +16,29 @@
 <nav class="nav">
 <ul class="gallery">
 <li class="gallery-title"><a href="index.html">Portfolio</a></li>
-<li><a href="dune-sunrise.html" class="active">Dune Sunrise</a></li>
+<li><a href="sunrise.html" class="active">Sunrise</a></li>
 <li><a href="dunes.html">Dunes</a></li>
 <li><a href="ink-drawings.html">Ink Drawings - Along 6A</a></li>
 <li><a href="charcoal.html">Charcoal</a></li>
+<li><a href="paintings-2.html">Paintings</a></li>
+<li><a href="pastels-2.html">Pastels</a></li>
+<li class="archive">
+<button type="button" class="section-toggle" aria-expanded="false">Archive</button>
+<ul class="archive-pages">
+<li><a href="paintings.html">Paintings</a></li>
+<li><a href="pastels.html">Pastels</a></li>
 </ul>
+</li>
+</ul>
+<script>
+document.querySelectorAll('.section-toggle').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var section = button.parentElement;
+    var open = section.classList.toggle('open');
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 <ul class="links">
 <li><a href="resume.html">Resume</a></li>
 <li><a href="contact.html">Contact</a></li>
@@ -29,7 +47,7 @@
 </aside>
 <main class="main image-page">
 <div class="container page-container">
-<h1 class="page-title">Dune Sunrise</h1>
+<h1 class="page-title">Sunrise</h1>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
     <img src="images/page-65C86020-BDA6-4706-A2A1-5A934039DD82.jpg" srcset="images/small-65C86020-BDA6-4706-A2A1-5A934039DD82.jpg 1200w, images/page-65C86020-BDA6-4706-A2A1-5A934039DD82.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-65C86020-BDA6-4706-A2A1-5A934039DD82.jpg" width="3840" height="2553" alt="Sunrise 1, Pastel, 7 x 10, 2026">
@@ -44,54 +62,63 @@
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg" srcset="images/small-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg 1200w, images/page-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg" width="3840" height="2553" alt="Sunrise 2" loading="lazy">
+    <img src="images/page-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg" srcset="images/small-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg 1200w, images/page-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6ADBA7A5-9299-4B53-B088-E0975102336F.jpg" width="3840" height="2553" alt="Sunrise 3, Pastel" loading="lazy">
   </button>
-  <figcaption class="caption">Sunrise 2</figcaption>
+  <figcaption class="caption">Sunrise 3, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg" srcset="images/small-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg 1200w, images/page-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg" width="3840" height="2894" alt="" loading="lazy">
+    <img src="images/page-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg" srcset="images/small-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg 1200w, images/page-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-84ED7046-33C5-4938-BA05-36D2E42E1921.jpg" width="3840" height="2894" alt="Sunrise 4, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 4, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg" srcset="images/small-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg 1200w, images/page-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg" width="3840" height="2891" alt="" loading="lazy">
+    <img src="images/page-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg" srcset="images/small-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg 1200w, images/page-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6BB8DB7E-E6A5-4D18-A1E3-BF786C03686C.jpg" width="3840" height="2891" alt="Sunrise 5, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 5, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg" srcset="images/small-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg 1200w, images/page-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg" width="3840" height="2868" alt="" loading="lazy">
+    <img src="images/page-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg" srcset="images/small-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg 1200w, images/page-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0D0EB889-EA00-436E-8BD3-2C7FD1D55F19.jpg" width="3840" height="2868" alt="Sunrise 6, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 6, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg" srcset="images/small-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg 1200w, images/page-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg" width="3840" height="2576" alt="" loading="lazy">
+    <img src="images/page-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg" srcset="images/small-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg 1200w, images/page-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-6DCE3E31-D113-441B-977A-6B5CE3C9EBC1.jpg" width="3840" height="2576" alt="Sunrise 7, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 7, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg" srcset="images/small-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg 1200w, images/page-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg" width="3840" height="2560" alt="" loading="lazy">
+    <img src="images/page-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg" srcset="images/small-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg 1200w, images/page-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-BA927156-4EA6-424C-AD63-91705BE9D9CE.jpg" width="3840" height="2560" alt="Sunrise 10, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 10, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg" srcset="images/small-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg 1200w, images/page-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg" width="3840" height="2538" alt="" loading="lazy">
+    <img src="images/page-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg" srcset="images/small-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg 1200w, images/page-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-35C3B64F-5643-45DD-A007-66B0D98A81A4.jpg" width="3840" height="2538" alt="Sunrise 11, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 11, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg" srcset="images/small-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg 1200w, images/page-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg" width="3840" height="2879" alt="" loading="lazy">
+    <img src="images/page-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg" srcset="images/small-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg 1200w, images/page-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-2D4FD23A-E74D-465B-81FF-519B7CB057F2.jpg" width="3840" height="2879" alt="Sunrise 12, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 12, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg" srcset="images/small-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg 1200w, images/page-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg" width="3840" height="2551" alt="" loading="lazy">
+    <img src="images/page-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg" srcset="images/small-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg 1200w, images/page-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0F32B5C0-481E-4CE5-885A-DB1F07A10534.jpg" width="3840" height="2551" alt="Sunrise 13, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 13, Pastel</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg" srcset="images/small-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg 1200w, images/page-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg" width="3840" height="2551" alt="" loading="lazy">
+    <img src="images/page-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg" srcset="images/small-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg 1200w, images/page-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-871D0E23-3AA5-4562-8DEF-B09796ACA608.jpg" width="3840" height="2551" alt="Sunrise 14, Pastel" loading="lazy">
   </button>
+  <figcaption class="caption">Sunrise 14, Pastel</figcaption>
 </figure>
 </div>
 <div class="lightbox" hidden>

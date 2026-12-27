@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=f9e3d974">
+<link rel="stylesheet" href="style.css?v=2aecd2bf">
 </head>
 <body>
 <div class="site">
@@ -16,11 +16,29 @@
 <nav class="nav">
 <ul class="gallery">
 <li class="gallery-title"><a href="index.html">Portfolio</a></li>
-<li><a href="dune-sunrise.html">Dune Sunrise</a></li>
+<li><a href="sunrise.html">Sunrise</a></li>
 <li><a href="dunes.html">Dunes</a></li>
 <li><a href="ink-drawings.html">Ink Drawings - Along 6A</a></li>
 <li><a href="charcoal.html">Charcoal</a></li>
+<li><a href="paintings-2.html">Paintings</a></li>
+<li><a href="pastels-2.html">Pastels</a></li>
+<li class="archive">
+<button type="button" class="section-toggle" aria-expanded="false">Archive</button>
+<ul class="archive-pages">
+<li><a href="paintings.html">Paintings</a></li>
+<li><a href="pastels.html">Pastels</a></li>
 </ul>
+</li>
+</ul>
+<script>
+document.querySelectorAll('.section-toggle').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var section = button.parentElement;
+    var open = section.classList.toggle('open');
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 <ul class="links">
 <li><a href="resume.html">Resume</a></li>
 <li><a href="contact.html" class="active">Contact</a></li>

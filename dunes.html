@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=f9e3d974">
+<link rel="stylesheet" href="style.css?v=2aecd2bf">
 </head>
 <body>
 <div class="site">
@@ -16,11 +16,29 @@
 <nav class="nav">
 <ul class="gallery">
 <li class="gallery-title"><a href="index.html">Portfolio</a></li>
-<li><a href="dune-sunrise.html">Dune Sunrise</a></li>
+<li><a href="sunrise.html">Sunrise</a></li>
 <li><a href="dunes.html" class="active">Dunes</a></li>
 <li><a href="ink-drawings.html">Ink Drawings - Along 6A</a></li>
 <li><a href="charcoal.html">Charcoal</a></li>
+<li><a href="paintings-2.html">Paintings</a></li>
+<li><a href="pastels-2.html">Pastels</a></li>
+<li class="archive">
+<button type="button" class="section-toggle" aria-expanded="false">Archive</button>
+<ul class="archive-pages">
+<li><a href="paintings.html">Paintings</a></li>
+<li><a href="pastels.html">Pastels</a></li>
 </ul>
+</li>
+</ul>
+<script>
+document.querySelectorAll('.section-toggle').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var section = button.parentElement;
+    var open = section.classList.toggle('open');
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 <ul class="links">
 <li><a href="resume.html">Resume</a></li>
 <li><a href="contact.html">Contact</a></li>
@@ -32,15 +50,15 @@
 <h1 class="page-title">Dunes</h1>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg" srcset="images/small-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg 1200w, images/page-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg" width="3840" height="3043" alt="&quot;In The Dunes&quot;, pastel on paper 9&quot; x 12&quot;, 2026">
+    <img src="images/page-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg" srcset="images/small-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg 1200w, images/page-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg" width="3840" height="2941" alt="&quot;Distant View of Race Point&quot;, pastel on paper 18&quot; x 25&quot;, 2026">
   </button>
-  <figcaption class="caption">&quot;In The Dunes&quot;, pastel on paper 9&quot; x 12&quot;, 2026</figcaption>
+  <figcaption class="caption">&quot;Distant View of Race Point&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg" srcset="images/small-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg 1200w, images/page-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg" width="3840" height="2936" alt="&quot;Path to Boris&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
+    <img src="images/page-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg" srcset="images/small-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg 1200w, images/page-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-0EFEFC94-897A-4990-9498-2CA6FAB482CD.jpg" width="3840" height="3043" alt="&quot;In The Dunes&quot;, pastel on paper 9&quot; x 12&quot;, 2026" loading="lazy">
   </button>
-  <figcaption class="caption">&quot;Path to Boris&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
+  <figcaption class="caption">&quot;In The Dunes&quot;, pastel on paper 9&quot; x 12&quot;, 2026</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
@@ -68,21 +86,15 @@
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
+    <img src="images/page-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg" srcset="images/small-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg 1200w, images/page-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-A3B2DCCA-2F8E-4878-9A2A-2F27E0A1AF4D.jpg" width="3840" height="2936" alt="&quot;Path to Boris&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
+  </button>
+  <figcaption class="caption">&quot;Path to Boris&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
+</figure>
+<figure class="artwork">
+  <button type="button" class="artwork-open" aria-label="View image larger">
     <img src="images/page-602581A3-DC64-444B-9057-888669C39C3D.jpg" srcset="images/small-602581A3-DC64-444B-9057-888669C39C3D.jpg 1200w, images/page-602581A3-DC64-444B-9057-888669C39C3D.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-602581A3-DC64-444B-9057-888669C39C3D.jpg" width="3840" height="2986" alt="&quot;Dune Shack&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
   </button>
   <figcaption class="caption">&quot;Dune Shack&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
-</figure>
-<figure class="artwork">
-  <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-E7C1E937-2680-4F0A-93FA-EEA0447CD565.jpg" srcset="images/small-E7C1E937-2680-4F0A-93FA-EEA0447CD565.jpg 1200w, images/page-E7C1E937-2680-4F0A-93FA-EEA0447CD565.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-E7C1E937-2680-4F0A-93FA-EEA0447CD565.jpg" width="3840" height="2973" alt="&quot;Kemp Shack End of Day&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
-  </button>
-  <figcaption class="caption">&quot;Kemp Shack End of Day&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
-</figure>
-<figure class="artwork">
-  <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg" srcset="images/small-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg 1200w, images/page-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg" width="3840" height="2941" alt="&quot;Distant View of Race Point&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
-  </button>
-  <figcaption class="caption">&quot;Distant View of Race Point&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
@@ -98,33 +110,15 @@
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg" srcset="images/small-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg 1200w, images/page-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg" width="3840" height="2904" alt="&quot;Painter&quot;, Oil on canvas, 9&quot; x 12&quot;" loading="lazy">
+    <img src="images/page-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg" srcset="images/small-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg 1200w, images/page-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-C9A335F2-18B5-4D89-84A8-C168164C2AC7.jpg" width="3840" height="2904" alt="&quot;Painter&quot;, Pastel, 9&quot; x 12&quot;" loading="lazy">
   </button>
-  <figcaption class="caption">&quot;Painter&quot;, Oil on canvas, 9&quot; x 12&quot;</figcaption>
+  <figcaption class="caption">&quot;Painter&quot;, Pastel, 9&quot; x 12&quot;</figcaption>
 </figure>
 <figure class="artwork">
   <button type="button" class="artwork-open" aria-label="View image larger">
     <img src="images/page-7C494FE8-9804-435D-A992-9C4FDB730833.jpg" srcset="images/small-7C494FE8-9804-435D-A992-9C4FDB730833.jpg 1200w, images/page-7C494FE8-9804-435D-A992-9C4FDB730833.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-7C494FE8-9804-435D-A992-9C4FDB730833.jpg" width="3840" height="2935" alt="&quot;Dunes, High Head&quot;, pastel on paper 18&quot; x 25&quot;, 2026" loading="lazy">
   </button>
   <figcaption class="caption">&quot;Dunes, High Head&quot;, pastel on paper 18&quot; x 25&quot;, 2026</figcaption>
-</figure>
-<figure class="artwork">
-  <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-4B1B582B-17E5-4CE7-A1FA-9454B05123CB.jpg" srcset="images/small-4B1B582B-17E5-4CE7-A1FA-9454B05123CB.jpg 1200w, images/page-4B1B582B-17E5-4CE7-A1FA-9454B05123CB.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-4B1B582B-17E5-4CE7-A1FA-9454B05123CB.jpg" width="3840" height="2840" alt="&quot;Edge of Dune and Sea&quot;, Oil on canvas, 21&quot; x 28&quot;" loading="lazy">
-  </button>
-  <figcaption class="caption">&quot;Edge of Dune and Sea&quot;, Oil on canvas, 21&quot; x 28&quot;</figcaption>
-</figure>
-<figure class="artwork">
-  <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-DCA9713F-01B0-4615-A923-6EA8837A41C2.jpg" srcset="images/small-DCA9713F-01B0-4615-A923-6EA8837A41C2.jpg 1200w, images/page-DCA9713F-01B0-4615-A923-6EA8837A41C2.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-DCA9713F-01B0-4615-A923-6EA8837A41C2.jpg" width="3840" height="2907" alt="&quot;Rising Dune&quot;, Oil on canvas, 12&quot; x 16&quot;" loading="lazy">
-  </button>
-  <figcaption class="caption">&quot;Rising Dune&quot;, Oil on canvas, 12&quot; x 16&quot;</figcaption>
-</figure>
-<figure class="artwork">
-  <button type="button" class="artwork-open" aria-label="View image larger">
-    <img src="images/page-BAAE4DBA-626E-4F02-A1EB-AC1902D6AC27.jpg" srcset="images/small-BAAE4DBA-626E-4F02-A1EB-AC1902D6AC27.jpg 1200w, images/page-BAAE4DBA-626E-4F02-A1EB-AC1902D6AC27.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 40px), 840px" data-full="images/large-BAAE4DBA-626E-4F02-A1EB-AC1902D6AC27.jpg" width="1920" height="2387" alt="&quot;Pond in Dunes&quot;, Oil on canvas, 18&quot; x 14&quot;" loading="lazy">
-  </button>
-  <figcaption class="caption">&quot;Pond in Dunes&quot;, Oil on canvas, 18&quot; x 14&quot;</figcaption>
 </figure>
 </div>
 <div class="lightbox" hidden>
