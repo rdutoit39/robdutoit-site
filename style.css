@@ -83,6 +83,17 @@ img { display: block; max-width: 100%; }
   font-size: 20px;
   margin-top: 12px;
 }
+.cover-page { max-width: 890px; }
+.cover-hero { display: block; }
+.cover-hero img { width: 100%; height: auto; }
+.cover-enter {
+  margin-top: 22px;
+  text-align: center;
+  font-family: 'Zilla Slab', Georgia, serif;
+  font-size: 17px;
+}
+.cover-enter a { color: #222222; }
+.cover-enter a:hover { opacity: .7; }
 
 .page-title {
   font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
@@ -221,6 +232,13 @@ html.lightbox-open, html.lightbox-open body { overflow: hidden; }
   cursor: pointer;
 }
 .contact-form button:hover { opacity: .85; }
+.contact-form button:disabled, .contact-form button:disabled:hover { opacity: .5; cursor: default; }
+.contact-form .form-status {
+  margin: 14px 0 0;
+  font-size: 15px;
+  color: #222222;
+}
+.contact-form .form-status[hidden] { display: none; }
 .form-thanks { margin-top: 24px; font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; }
 
 @media (max-width: 760px) {

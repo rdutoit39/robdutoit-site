@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rob DuToit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=baf2f7f7">
+</head>
+<body>
+<div class="site">
+<aside class="sidebar">
+<div class="logo"><a href="index.html">Rob DuToit</a></div>
+<nav class="nav">
+<ul class="gallery">
+<li class="gallery-title"><a href="portfolio.html" class="active">Portfolio</a></li>
+<li><a href="sunrise.html">Sunrise</a></li>
+<li><a href="dunes.html">Dunes</a></li>
+<li><a href="ink-drawings.html">Ink Drawings - Along 6A</a></li>
+<li><a href="charcoal.html">Charcoal</a></li>
+<li><a href="paintings-2.html">Paintings</a></li>
+<li><a href="pastels-2.html">Pastels</a></li>
+<li class="archive">
+<button type="button" class="section-toggle" aria-expanded="false">Archive</button>
+<ul class="archive-pages">
+<li><a href="paintings.html">Paintings</a></li>
+<li><a href="pastels.html">Pastels</a></li>
+</ul>
+</li>
+</ul>
+<script>
+document.querySelectorAll('.section-toggle').forEach(function (button) {
+  button.addEventListener('click', function () {
+    var section = button.parentElement;
+    var open = section.classList.toggle('open');
+    button.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
+<ul class="links">
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</aside>
+<main class="main home">
+<div class="container grid-container">
+<section class="grid">
+<a class="cover" href="sunrise.html">
+  <div class="cover-image"><img src="images/cover-65C86020-BDA6-4706-A2A1-5A934039DD82.jpg" alt="Sunrise" loading="lazy"></div>
+  <div class="cover-title">Sunrise</div>
+</a>
+<a class="cover" href="dunes.html">
+  <div class="cover-image"><img src="images/cover-1AA7D8D2-1F1B-48E7-94F9-045A838B02D5.jpg" alt="Dunes" loading="lazy"></div>
+  <div class="cover-title">Dunes</div>
+</a>
+<a class="cover" href="ink-drawings.html">
+  <div class="cover-image"><img src="images/cover-9F97FDCB-6300-4289-B0F3-171D2D49DDED.jpg" alt="Ink Drawings - Along 6A" loading="lazy"></div>
+  <div class="cover-title">Ink Drawings - Along 6A</div>
+</a>
+<a class="cover" href="charcoal.html">
+  <div class="cover-image"><img src="images/cover-E00334AE-8129-4ADD-9B31-21DF792965D2.jpg" alt="Charcoal" loading="lazy"></div>
+  <div class="cover-title">Charcoal</div>
+</a>
+<a class="cover" href="paintings-2.html">
+  <div class="cover-image"><img src="images/cover-604761DE-0D1F-4886-96A7-FE14E78EB138.jpg" alt="Paintings" loading="lazy"></div>
+  <div class="cover-title">Paintings</div>
+</a>
+<a class="cover" href="pastels-2.html">
+  <div class="cover-image"><img src="images/cover-FC099380-0528-44BC-9712-BB219B330B92.jpg" alt="Pastels" loading="lazy"></div>
+  <div class="cover-title">Pastels</div>
+</a>
+</section>
+</div>
+</main>
+</div>
+</body>
+</html>

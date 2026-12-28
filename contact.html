@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=2aecd2bf">
+<link rel="stylesheet" href="style.css?v=baf2f7f7">
 </head>
 <body>
 <div class="site">
@@ -15,7 +15,7 @@
 <div class="logo"><a href="index.html">Rob DuToit</a></div>
 <nav class="nav">
 <ul class="gallery">
-<li class="gallery-title"><a href="index.html">Portfolio</a></li>
+<li class="gallery-title"><a href="portfolio.html">Portfolio</a></li>
 <li><a href="sunrise.html">Sunrise</a></li>
 <li><a href="dunes.html">Dunes</a></li>
 <li><a href="ink-drawings.html">Ink Drawings - Along 6A</a></li>
@@ -49,10 +49,10 @@ document.querySelectorAll('.section-toggle').forEach(function (button) {
 <div class="container page-container">
 <h1 class="page-title">Contact</h1>
 <div class="text-content">
-<p>For inquiries about available work, commissions or classes, please send a message using the form below.</p>
+<p>For comments or inquiries about available work, commissions or classes, please send a message using the form below.</p>
 
 </div>
-<form class="contact-form" action="https://formsubmit.co/rdutoit39@gmail.com" method="POST">
+<form class="contact-form" action="https://formsubmit.co/rdutoit39@gmail.com" method="POST" data-endpoint="https://formsubmit.co/ajax/rdutoit39@gmail.com">
 <input type="hidden" name="_subject" value="New message from robdutoit.com">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://robdutoit.com/contact.html?sent=1">
@@ -61,13 +61,59 @@ document.querySelectorAll('.section-toggle').forEach(function (button) {
 <label>Email Address *<input type="email" name="email" required></label>
 <label>Message *<textarea name="message" rows="7" required></textarea></label>
 <button type="submit">Submit</button>
+<p class="form-status" role="status" hidden></p>
 </form>
 <p class="form-thanks" hidden>Thank you! Your message has been sent.</p>
 <script>
-if (new URLSearchParams(location.search).has('sent')) {
-  document.querySelector('.contact-form').hidden = true;
-  document.querySelector('.form-thanks').hidden = false;
-}
+(function () {
+  var form = document.querySelector('.contact-form');
+  var thanks = document.querySelector('.form-thanks');
+  var status = form.querySelector('.form-status');
+  var button = form.querySelector('button');
+  if (new URLSearchParams(location.search).has('sent')) {
+    form.hidden = true;
+    thanks.hidden = false;
+    return;
+  }
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (button.disabled) return;
+    var data = new FormData(form);
+    if (String(data.get('_honey') || '').trim() !== '') return;
+    var payload = {};
+    data.forEach(function (value, key) { payload[key] = value; });
+    var label = button.textContent;
+    button.disabled = true;
+    button.textContent = 'Sending…';
+    status.hidden = true;
+    var controller = new AbortController();
+    var timer = setTimeout(function () { controller.abort(); }, 25000);
+    fetch(form.getAttribute('data-endpoint'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: controller.signal
+    }).then(function (response) {
+      return response.json().then(function (body) {
+        return { ok: response.ok, body: body };
+      }, function () {
+        return { ok: false, body: null };
+      });
+    }).then(function (result) {
+      var success = result.body && (result.body.success === true || result.body.success === 'true');
+      if (!result.ok || !success) throw new Error('send failed');
+      form.hidden = true;
+      thanks.hidden = false;
+    }).catch(function () {
+      button.disabled = false;
+      button.textContent = label;
+      status.textContent = 'The message could not be sent just now. Please try again later.';
+      status.hidden = false;
+    }).finally(function () {
+      clearTimeout(timer);
+    });
+  });
+})();
 </script>
 </div>
 </main>
