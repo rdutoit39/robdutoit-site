@@ -62,7 +62,7 @@ img { display: block; max-width: 100%; }
 .main.image-page { padding-top: 77.60px; }
 .main.cover {
   height: 100vh;
-  padding: 48px;
+  padding: 58px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
