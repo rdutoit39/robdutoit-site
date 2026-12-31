@@ -57,7 +57,7 @@ img { display: block; max-width: 100%; }
 .main {
   flex: 1 1 auto;
   min-width: 0;
-  padding: 181px 90px 100px;
+  padding: 136px 176px 100px;
 }
 .main.image-page { padding-top: 77.60px; }
 .main.cover {
