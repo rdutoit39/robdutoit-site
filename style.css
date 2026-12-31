@@ -141,13 +141,14 @@ img { display: block; max-width: 100%; }
 .artwork img {
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 136px);
+  max-height: calc(100dvh - 136px);
+  object-fit: contain;
+  object-position: center;
 }
 .artwork-open {
   display: block;
   width: 100%;
-  width: min(100%, calc((100vh - 136px) * var(--w) / var(--h)));
-  width: min(100%, calc((100dvh - 136px) * var(--w) / var(--h)));
-  max-width: 100%;
   padding: 0;
   border: 0;
   background: none;
