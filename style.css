@@ -138,7 +138,14 @@ img { display: block; max-width: 100%; }
 }
 .artwork { margin-bottom: 83px; }
 .artwork:last-child { margin-bottom: 0; }
-.artwork img { width: 100%; height: auto; }
+.artwork img {
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 136px);
+  max-height: calc(100dvh - 136px);
+  object-fit: contain;
+  object-position: center;
+}
 .artwork-open {
   display: block;
   width: 100%;
