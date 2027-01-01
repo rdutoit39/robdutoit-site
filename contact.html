@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;family=Zilla+Slab:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=7a31cbc0">
+<link rel="stylesheet" href="style.css?v=de5dc155">
 </head>
 <body>
 <div class="site">
@@ -53,11 +53,10 @@ document.querySelectorAll('.section-toggle').forEach(function (button) {
 <p>For comments or inquiries about available work, commissions or classes, please send a message using the form below.</p>
 
 </div>
-<form class="contact-form" action="https://formsubmit.co/rdutoit39@gmail.com" method="POST" data-endpoint="https://formsubmit.co/ajax/rdutoit39@gmail.com">
+<form class="contact-form" action="https://flowform.to/rdutoit39@gmail.com" method="POST" data-endpoint="https://flowform.to/rdutoit39@gmail.com">
 <input type="hidden" name="_subject" value="New message from robdutoit.com">
-<input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://robdutoit.com/contact.html?sent=1">
-<input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off">
+<input type="text" name="_gotcha" class="form-honey" tabindex="-1" autocomplete="off">
 <label>Name *<input type="text" name="name" required></label>
 <label>Email Address *<input type="email" name="email" required></label>
 <label>Message *<textarea name="message" rows="7" required></textarea></label>
@@ -80,7 +79,7 @@ document.querySelectorAll('.section-toggle').forEach(function (button) {
     event.preventDefault();
     if (button.disabled) return;
     var data = new FormData(form);
-    if (String(data.get('_honey') || '').trim() !== '') return;
+    if (String(data.get('_gotcha') || '').trim() !== '') return;
     var payload = {};
     data.forEach(function (value, key) { payload[key] = value; });
     var label = button.textContent;
@@ -119,5 +118,7 @@ document.querySelectorAll('.section-toggle').forEach(function (button) {
 </div>
 </main>
 </div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"6211b816f1934de99c646b2962f80079"}'></script>
+
 </body>
 </html>
